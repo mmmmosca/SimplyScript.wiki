@@ -1,6 +1,7 @@
 Welcome to the SimplyScript wiki!
 
 Commands:
+
 prt: display a string without going to the next line.
 
 prtl: display a string and going to the next line.
