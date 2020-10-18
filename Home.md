@@ -22,7 +22,7 @@ cif: displays boolean values.
 
 `cif 1 eql 1`: true
 
-`cif 1 `neql 1`: false
+`cif 1 neql 1`: false
 
 type.list: [only on the console] displays the variable types.
 
