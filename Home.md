@@ -18,7 +18,11 @@ prttype: display a variable value directly by writing the name.
 
 `ex: prttype var_name`
 
-type.list: [only on the console] displays the variable types.ù
+cif: displays boolean values.
+`cif 1 eql 1`: true
+`cif 1 `neql 1`: false
+
+type.list: [only on the console] displays the variable types.
 
 `type.list`
 
