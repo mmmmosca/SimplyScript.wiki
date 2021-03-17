@@ -48,17 +48,15 @@ lopf: choose a start and a destination (or insert a number and insert another af
 
 `ex: lopf 0 3 ++ hello`
 
-cif & cels: theese are the conditions we start with 'cif' and we end with 'ed' if you whant put this other condition 'cels' and end it with 'ed'
+cif & cels: theese are the conditions we start with `cif` and we end with `ed` if you want put this other condition `cels` and end it with `ed`
 
-'ex: cif 1 eql 1 cels 1 neql 2'
+`ex: cif 1 eql 1 cels 1 neql 2`
 
-funt: with this command you can create a function were you put some commands, choose the number of commands, and execute the output of the function with the 'cal' command
+funt: with this command you can create a function were you put some commands, choose the number of commands, and execute the output of the function with the `cal` command
 
-'ex: funt name 1
-
+`ex: funt name 1
          prt
-
-cal name hello'
+cal name hello`
 
 ext: [only on the console] exit from the console.
 
