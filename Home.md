@@ -48,11 +48,7 @@ cif & cels: theese are the conditions we start with `cif` and we end with `ed` i
 
 funt: with this command you can create a function were you put some commands, choose the number of commands, and execute the output of the function with the `cal` command
 
-`ex: funt name 1
-
-         prt
-
-cal name hello`
+`ex: funt name 1..cal name hello`
 
 ext: [only on the console] exit from the console.
 
