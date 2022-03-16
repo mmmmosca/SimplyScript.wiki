@@ -18,11 +18,11 @@ prttype: display a variable value directly by writing the name.
 
 `ex: prttype var_name`
 
-type.list: [only on the console] displays the variable types.
+type.list: displays the variable types.
 
 `type.list`
 
-inputtype.list. [only on console] displays the input types.
+inputtype.list: displays the input types.
 
 `inputtype.list`
 
@@ -30,7 +30,7 @@ type: choose a variable type a name for the var and the value.
 
 `ex: type in name 12`
 
-vcm: [only on console] it makes a virtual space for the commands (for exit type 'ext').
+vcm: it makes a virtual space for the commands (for exit type 'ext').
 
 `vcm`
 
@@ -50,7 +50,7 @@ funt: with this command you can create a function were you put some commands, ch
 
 `ex: funt name 1..cal name hello`
 
-ext: [only on the console] exit from the console.
+ext: exit from the console.
 
 `ext`
 
