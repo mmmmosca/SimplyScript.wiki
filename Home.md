@@ -1,5 +1,9 @@
 Welcome to the SimplyScript wiki!
 
+SPECIAL CHARACTER!!
+Due to my excessive stupidity, i couldn't find a way to accept spaces :/
+So i made a specal character called "space notation" ("_")
+
 Commands:
 
 hlp: displays all the commans sintax
@@ -53,5 +57,4 @@ funt: with this command you can create a function were you put some commands, ch
 ext: exit from the console.
 
 `ext`
-
 
