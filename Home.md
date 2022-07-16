@@ -2,7 +2,7 @@ Welcome to the SimplyScript wiki!
 
 SPECIAL CHARACTER!!
 Due to my excessive stupidity, i couldn't find a way to accept spaces :/
-So i made a specal character called "space notation" ("_")
+So i made a specal character called "space notation" ("_") use it with `prt` and `prtl`
 
 Commands:
 
