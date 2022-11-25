@@ -1,9 +1,5 @@
 Welcome to the SimplyScript wiki!
 
-SPECIAL CHARACTER!!
-Due to my excessive stupidity, i couldn't find a way to accept spaces :/
-So i made a specal character called "space notation" ("_") use it with `prt` and `prtl`
-
 Commands:
 
 hlp: displays all the commans sintax
@@ -12,11 +8,11 @@ hlp: displays all the commans sintax
 
 prt: display a string without going to the next line.
 
-`ex: prt hello`
+`ex: prt hello world`
 
 prtl: display a string and going to the next line.
 
-`ex: prtl hello`
+`ex: prtl hello world`
 
 prttype: display a variable value directly by writing the name.
 
@@ -40,11 +36,11 @@ vcm: it makes a virtual space for the commands (for exit type 'ext').
 
 lope: choose a start and a destination (or insert a number and insert another after which the first number will be increased by one), and finally choose a string to repeat.
 
-`ex: lope 0 3 hello`
+`ex: lope 0 3 hello world`
 
 lopf: choose a start and a destination (or insert a number and insert another after which the first number will be increased by one but this time you will choose to '++' and 'fe', '++' is the same thing of lope and 'fe' it the same thing of lope but for ever), and finally choose a string to repeat.
 
-`ex: lopf 0 3 ++ hello`
+`ex: lopf 0 3 ++ hello world`
 
 cif & cels: theese are the conditions we start with `cif` and we end with `ed` if you want put this other condition `cels` and end it with `ed`
 
