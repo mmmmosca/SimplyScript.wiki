@@ -14,6 +14,8 @@ prtl: display a string and going to the next line.
 
 `ex: prtl hello world`
 
+!!!IMPORTANT!!!: remember to put an underscore(_) in between word to print a space
+
 prttype: display a variable value directly by writing the name.
 
 `ex: prttype var_name`
